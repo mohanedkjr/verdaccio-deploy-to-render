@@ -6,7 +6,7 @@ auth:
 uplinks: {}
 packages:
   '@chef-engine/*':
-    access: chef-publisher
+    access: [chef-publisher, chef-reader]
     publish: chef-publisher
     unpublish: []
   '**':
