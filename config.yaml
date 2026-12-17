@@ -1,0 +1,16 @@
+storage: /verdaccio/storage/chef
+auth:
+  htpasswd:
+    file: /tmp/chef-htpasswd
+    max_users: -1
+uplinks: {}
+packages:
+  '@chef-engine/*':
+    access: chef-publisher
+    publish: chef-publisher
+    unpublish: []
+  '**':
+    access: []
+    publish: []
+    unpublish: []
+log: { type: stdout, format: pretty, level: warn }
